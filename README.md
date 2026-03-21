@@ -160,7 +160,7 @@ interface specifications, architecture, and backend scaffolding are actively bei
 | Eden Oyekola | CQO & Co-Founder | — |
 | Wycliffe Nakamotor | Advisor — Developer Relations, Hackquest | — |
 | Keiko Desu | Advisor — Full Stack & Blockchain Developer | — |
-| Digo | Advisor — Full Stack & Blockchain Developer | [@Digoska](https://github.com/Digoska) |
+| Nikodem Zelenak | Technical Advisor — Full Stack & Blockchain Developer | [@Digoska](https://github.com/Digoska) |
 ---
 ## Whitepaper
 Full technical specification, threat model, security analysis, and smart contract architecture available at:
