@@ -143,12 +143,12 @@ interface specifications, architecture, and backend scaffolding are actively bei
 | Component | Status |
 |---|---|
 | Technical whitepaper | ✅ Published — algiz.tech |
-| Smart contract interfaces | ✅ Defined |
-| Backend service | 🔄 In development |
+| Smart contract interfaces | ✅ Deployed|
+| Backend service | ✅ Active |
 | Mobile app mockups | ✅ Complete |
 | Smart contract implementation | ⏳ Pending funding |
 | Security audit #1 | ⏳ Q2 2026 |
-| Testnet deployment | ⏳ Q2 2026 |
+| Testnet deployment | ✅ Live on Scroll Sepolia |
 | Security audit #2 | ⏳ Q3 2026 |
 | Mainnet launch | ⏳ Q3 2026 |
 ---
@@ -158,7 +158,7 @@ interface specifications, architecture, and backend scaffolding are actively bei
 | Moses Ukuti | CEO & Co-Founder | [@Moukuti](https://github.com/Moukuti) |
 | Daniel Agbeni | CTO & Co-Founder | [@DanielAgbeni](https://github.com/DanielAgbeni) |
 | Eden Oyekola | CQO & Co-Founder | — |
-| Wycliffe Nakamotor | Advisor — Developer Relations, Hackquest | — |
+| Wycliffe Osano | Advisor — Developer Relations, Hackquest | — |
 | Keiko Desu | Advisor — Full Stack & Blockchain Developer | — |
 | Nikodem Zelenak | Technical Advisor — Full Stack & Blockchain Developer | [@Digoska](https://github.com/Digoska) |
 ---
